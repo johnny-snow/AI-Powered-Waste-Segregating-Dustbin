@@ -18,4 +18,4 @@ The base conditions of base servo and the flap both are set to 90 degrees. This 
 ![Front View of AI-Based Waste Segregation System](images/dustbin_front.jpeg)
 
 ### Top
-![Top View of AI-Based Waste Segregation System](images/dustbin_top_view.jpeg)
+![Top View of AI-Based Waste Segregation System](images/dustbin_top_view..jpeg)
