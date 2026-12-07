@@ -16,5 +16,5 @@ The base conditions of base servo and the flap both are set to 90 degrees. This 
 
 <p align="center">
   <img src="images/dustbin_front.jpeg" width="400">
-  <img src="images/dustbin_top_view.jpeg" width="400">
+  <img src="images/dustbin_top_view..jpeg" width="400">
 </p>
