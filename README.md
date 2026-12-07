@@ -14,8 +14,8 @@ The base conditions of base servo and the flap both are set to 90 degrees. This 
 '3' makes the base go o 0 degrees and the flap gores to 0 degrees as well, feeding the garbage to the 3rd compartment.
 ## Structure
 
-### Front
-![Front View of AI-Based Waste Segregation System](images/dustbin_front.jpeg)
+### Front View
+<img src="images/dustbin_front.jpeg" width="400">
 
-### Top
-![Top View of AI-Based Waste Segregation System](images/dustbin_top_view..jpeg)
+### Top View
+<img src="images/dustbin_top_view..jpeg" width="400">
