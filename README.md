@@ -12,3 +12,10 @@ The base conditions of base servo and the flap both are set to 90 degrees. This 
 '4' makes the flap rotate to 0 degrees and thus making is fall on the 4th compartment.
 '2' makes the base rotate to 180 degrees and then the flap rotates to 180 to make the garbage fall.
 '3' makes the base go o 0 degrees and the flap gores to 0 degrees as well, feeding the garbage to the 3rd compartment.
+## Structure
+
+### Front
+![Front View of AI-Based Waste Segregation System](images/dustbin_front.jpeg)
+
+### Top
+![Top View of AI-Based Waste Segregation System](images/dustbin_top_view.jpeg)
