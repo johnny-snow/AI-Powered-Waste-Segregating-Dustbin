@@ -11,7 +11,7 @@ The base conditions of base servo and the flap both are set to 90 degrees. This 
 '1' makes the flap servo turn  to 180 degrees (angles of the servos) thus making the garbage fall in the 1st compartment. 
 '4' makes the flap rotate to 0 degrees and thus making is fall on the 4th compartment.
 '2' makes the base rotate to 180 degrees and then the flap rotates to 180 to make the garbage fall.
-'3' makes the base go o 0 degrees and the flap gores to 0 degrees as well, feeding the garbage to the 3rd compartment.
+'3' makes the base go to 0 degrees and the flap gores to 0 degrees as well, feeding the garbage to the 3rd compartment.
 ## Structure
 
 <p align="center">
